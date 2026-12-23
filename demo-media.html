@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FOREGROUND_SERVICE_MEDIA_PLAYBACK Demo — interval-training-but-fun</title>
+  <style>
+    :root {
+      --bg: #0B0E14;
+      --surface: #151B26;
+      --border: #2B364B;
+      --text: #F4F7FB;
+      --muted: #B6C2D9;
+      --lime: #B8FF3B;
+      --cyan: #29D3FF;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header {
+      margin-bottom: 24px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.6rem;
+      letter-spacing: -0.02em;
+    }
+    .tagline {
+      margin: 0;
+      color: var(--muted);
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    .video-wrap {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 18px;
+    }
+    video {
+      max-height: 75vh;
+      max-width: 100%;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background: #000;
+    }
+    h2 {
+      margin-top: 0;
+      font-size: 1.1rem;
+      color: var(--lime);
+    }
+    ul {
+      padding-left: 20px;
+      margin: 0;
+    }
+    li { margin-bottom: 8px; }
+    a {
+      color: var(--cyan);
+      text-decoration: underline;
+    }
+    .nav {
+      display: flex;
+      gap: 14px;
+      margin-top: 16px;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 18px;
+      border-radius: 12px;
+      background: var(--lime);
+      color: #0B0E14;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .btn-secondary {
+      display: inline-block;
+      padding: 12px 18px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    footer {
+      margin-top: 32px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>FOREGROUND_SERVICE_MEDIA_PLAYBACK Demo</h1>
+      <p class="tagline">interval-training-but-fun (<code>com.hobbytools.intervaltrainingbutfun</code>) — Android 14 (API 34), v1.0.4</p>
+    </header>
+
+    <section class="card">
+      <div class="video-wrap">
+        <video controls playsinline preload="metadata" src="./fgs-media-demo.mp4">
+          Your browser does not support embedded MP4 playback. Use the direct download link below.
+        </video>
+      </div>
+      <div class="nav">
+        <a class="btn" href="./fgs-media-demo.mp4" download>Download MP4</a>
+        <a class="btn-secondary" href="./index.html">Back to Home</a>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>What this recording demonstrates</h2>
+      <ul>
+        <li>User opens <em>Quick Set</em>, grants audio library access, and assigns a local device music track (<em>Run Tempo Track</em>) to the work intervals.</li>
+        <li>When the indoor workout reaches <em>Run 1</em>, the track plays continuously (<strong>NOW PLAYING: Run Tempo Track</strong>).</li>
+        <li>When the app is minimized to the home screen, the ongoing Android 14 media playback notification remains active with track metadata (<strong>Run Tempo Track — Work 1/6 &bull; 400 meters</strong>), live progress indicator, Pause and Stop controls, and the <strong>1 app is active</strong> status indicator.</li>
+        <li>Returning to the app and finishing the workout stops playback and tears down the foreground service.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Contact</h2>
+      <p>Questions about this permission declaration: <a href="mailto:hobbytools.support@gmail.com">hobbytools.support@gmail.com</a></p>
+    </section>
+
+    <footer>&copy; 2026 interval-training-but-fun</footer>
+  </main>
+</body>
+</html>
